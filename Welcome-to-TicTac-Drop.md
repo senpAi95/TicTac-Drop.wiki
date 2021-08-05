@@ -35,15 +35,15 @@ Datamodel (Where/how to store data)
 
 Individual components
 
-Scale
+### Scale
 LoadBalancer, Horizontal scaling
 
-Availability
+### Availability
 system availability by instances
 
-Ratelimiter
+### Ratelimiter
 Plans for implementations of RateLimiter.
 Each game can be behind a key and we if things go wrong we can disable that key for our system.
 
-Tradeoffs?
+### Tradeoffs?
 Chose consistency over availability for DB. (Game transaction should be consistent over easily available or stale reads)
