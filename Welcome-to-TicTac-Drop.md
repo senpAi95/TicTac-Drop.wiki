@@ -10,7 +10,7 @@ Performance
 
 Cost
 
-### Functional Requirements
+[Functional Requirements](https://github.com/senpAi95/TicTac-Drop/wiki/Functional-Requirements)
 
 Non Functional Requirements
 
