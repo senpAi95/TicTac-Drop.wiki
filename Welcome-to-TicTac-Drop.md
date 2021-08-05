@@ -27,6 +27,7 @@ Because of initial development. If choosing for easy maintenance we can choose A
 ### [Functional Requirements](https://github.com/senpAi95/TicTac-Drop/wiki/Functional-Requirements)
 
 Non Functional Requirements
+System Quality. should be fast, consistent, fault tolerant, secure.
 
 High level design
 
