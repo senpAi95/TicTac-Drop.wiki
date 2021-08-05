@@ -1,6 +1,6 @@
 # Design
 
-What?
+[Aim](https://github.com/senpAi95/TicTac-Drop/wiki/Aim)
 
 Users
 
