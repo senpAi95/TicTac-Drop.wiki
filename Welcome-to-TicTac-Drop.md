@@ -15,11 +15,16 @@ Players who can play the game
 * How much data is queried per request?
  Depends on our data model, currently its no more than 550 Bytes which is equal to 7.86 MB/s from Database.
 
-Performance
+### Performance
+How fast our system can be be for a request?
+ColdStart vs WarmStart (110 ms vs 8 ms)
 
-Cost
+### Cost
+Minimize cost of development ? YES 
+Minimize cost of maintenance ? NO
+Because of initial development. If choosing for easy maintenance we can choose Amazon services.
 
-[Functional Requirements](https://github.com/senpAi95/TicTac-Drop/wiki/Functional-Requirements)
+### [Functional Requirements](https://github.com/senpAi95/TicTac-Drop/wiki/Functional-Requirements)
 
 Non Functional Requirements
 
