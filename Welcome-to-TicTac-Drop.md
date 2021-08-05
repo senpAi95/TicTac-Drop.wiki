@@ -27,7 +27,7 @@ Because of initial development. If choosing for easy maintenance we can choose A
 ### [Functional Requirements](https://github.com/senpAi95/TicTac-Drop/wiki/Functional-Requirements)
 
 Non Functional Requirements
-System Quality. should be fast, consistent, fault tolerant, secure.
+System Quality. (should be fast, consistent, fault tolerant, secure)
 
 High level design
 
@@ -36,9 +36,14 @@ Datamodel (Where/how to store data)
 Individual components
 
 Scale
+LoadBalancer, Horizontal scaling
 
 Availability
+system availability by instances
 
 Ratelimiter
+Plans for implementations of RateLimiter.
+Each game can be behind a key and we if things go wrong we can disable that key for our system.
 
 Tradeoffs?
+Chose consistency over availability for DB. (Game transaction should be consistent over easily available or stale reads)
