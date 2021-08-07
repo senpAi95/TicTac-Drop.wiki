@@ -54,3 +54,4 @@ Implementing OAuth 2.0 (WIP)
 
 ### Tradeoffs?
 Chose consistency over availability for DB. (Game transaction should be consistent over easily available or stale reads)
+(Might have downtime for couple of seconds while recovering the dbfailures unlike Cassandra)
