@@ -21,22 +21,26 @@ ColdStart vs WarmStart (110 ms vs 8 ms)
 
 ### Cost
 Minimize cost of development ? YES 
-Minimize cost of maintenance ? NO
-Because of initial development. If choosing for easy maintenance we can choose Amazon services.
+Minimize cost of maintenance ? YES
+Because of initial development. If choosing for easy maintenance we can choose Amazon services. But for development cost is time so main intention was to reduce the cost.
 
 ### [Functional Requirements](https://github.com/senpAi95/TicTac-Drop/wiki/Functional-Requirements)
 
-Non Functional Requirements
-System Quality. (should be fast, consistent, fault tolerant, secure)
+### Non Functional Requirements
+System Quality.
+* Should be fast
+* Consistent
+* Fault tolerant,
+* Secure
 
-High level design
+### High level design
+![High level design](https://github.com/senpAi95/TicTac-Drop/blob/main/screenshots/design.PNG)
 
-Datamodel (Where/how to store data)
-
-Individual components
+### Datamodel (Where/how to store data)
+There were 2 options, SQL or NoSQL. SQL though showed high consistency with a single point of failure, analyzing the relations between models and implementing it precisely would have increased cost of development. MongoDB uses Document structure with high availability also guaranteeing consistency as there will be only one leader which provides both reads and writes. MongoDB integration with Dropwizard was easy and simple enough with custom codec for encoding and decoding was the go forward implementation for this service.
 
 ### Scale
-LoadBalancer, Horizontal scaling
+LoadBalancer, Horizontal scaling and Sharding for DB
 
 ### Availability
 system availability by instances
@@ -44,6 +48,9 @@ system availability by instances
 ### Ratelimiter
 Plans for implementations of RateLimiter.
 Each game can be behind a key and we if things go wrong we can disable that key for our system.
+
+### Security
+Implementing OAuth 2.0 (WIP)
 
 ### Tradeoffs?
 Chose consistency over availability for DB. (Game transaction should be consistent over easily available or stale reads)
